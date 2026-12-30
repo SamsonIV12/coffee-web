@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-olive-header: #5c4b1a;
+  --color-olive-nav: #483910;
+  --color-olive-border: #766227;
+  --color-parchment-gold: #e2ce73;
+  --color-parchment-soft: #eadc93;
+  --color-parchment-deep: #d4be5d;
+  --color-espresso-dark: #2c1d05;
+  --color-espresso-btn: #4b3105;
+  --color-espresso-btn-hover: #352203;
+  --color-espresso-muted: #5c4318;
+  --color-cream-surface: #fcf9ef;
+  --color-cream-text: #fdf9ec;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-espresso-dark);
+    background-color: var(--color-parchment-gold);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-parchment-gold);
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(44, 29, 5, 0.32) 0%,
+        rgba(75, 49, 5, 0.42) 55%,
+        rgba(44, 29, 5, 0.56) 100%
+      ),
+      url("/assets/aistudio/image_1e52aadf.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: var(--color-espresso-dark);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-espresso-btn);
+  }
+}
+
+.heritage-plaque {
+  position: relative;
+  background-color: var(--color-espresso-btn);
+  color: var(--color-cream-text);
+  border: 1px solid #c9a94e;
+  box-shadow: 0 4px 16px rgba(20, 12, 2, 0.4);
+}
+
+.heritage-plaque::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 1px solid rgba(226, 206, 115, 0.45);
+  pointer-events: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

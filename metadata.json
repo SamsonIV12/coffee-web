@@ -1,0 +1,6 @@
+{
+  "name": "Zemen Buna",
+  "description": "An Ethiopian heritage coffee house and online ordering storefront featuring Addis Ababa café menus, roasted coffee tins, and gift baskets priced in Ethiopian Birr (ETB).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
